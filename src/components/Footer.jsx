@@ -1,34 +1,8 @@
 import { motion } from "framer-motion";
+import appleLogo from "../../assets/App Store.537219f079dde0437e2c8e0e3ec2162d 1.png";
+import playStoreLogo from "../../assets/Google Play.c5689d4f9b55e58a8076b39af11d5ab9 1.png";
 
 const footerLinks = ["Home", "About us", "Contact us", "Privacy policy"];
-
-function AppleLogo() {
-  return (
-    <svg
-      width="18"
-      height="18"
-      viewBox="0 0 24 24"
-      fill="currentColor"
-      className="text-white/50"
-    >
-      <path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.7 9.05 7.07c1.32.07 2.23.65 3 .68.96-.08 1.88-.73 3.04-.62 1.31.13 2.29.63 2.99 1.57-2.72 1.65-2.29 5.33.78 6.54-.53 1.32-1.2 2.69-1.81 5.04zM12.03 7c-.06-3.27 2.66-5.91 5.69-6 .37 3.08-2.74 6.02-5.69 6z" />
-    </svg>
-  );
-}
-
-function PlayStoreLogo() {
-  return (
-    <svg
-      width="18"
-      height="18"
-      viewBox="0 0 24 24"
-      fill="currentColor"
-      className="text-white/50"
-    >
-      <path d="M3.18 23.76c.28.15.62.14.91-.03l12.18-6.71-2.72-2.72-10.37 9.46zm-1.07-20.3c-.08.23-.11.48-.11.74v19.6c0 .26.04.51.11.74l10.73-9.77L2.11 3.46zm18.47 8.51l-2.51-1.39-3.11 2.83 3.11 2.83 2.54-1.4c.73-.4.73-1.47-.03-1.87zm-12.64 2.16L3.18.24C2.89.07 2.55.06 2.26.21L13 10.97l-4.03 3.96z" />
-    </svg>
-  );
-}
 
 export default function Footer() {
   return (
@@ -38,44 +12,40 @@ export default function Footer() {
         <div>
           <a
             href="#"
-            className="font-montserrat font-bold tracking-tight text-[28px] tracking-wide text-white no-underline block mb-3"
+            className="font-montserrat font-bold text-[28px] tracking-wide text-white no-underline block mb-3"
           >
             <span className="text-brand-red">Q</span>uickShow
           </a>
-          <p className="font-montserrat font-bold tracking-tighttext-white/40 text-sm leading-relaxed max-w-[280px] mb-6">
-            Lorem Ipsum has been the industry's standard dummy text ever since
-            the 1500s, when an unknown printer took a galley of type and
-            scrambled it to make a type specimen book.
+
+          <p className="font-montserrat text-white/40 text-sm leading-relaxed max-w-[280px] mb-6">
+            This is a sample text on the website of Quickshow which is supposed
+            to be a movie streaming platform where one can watch multiple
+            movies.
           </p>
-          <div className="font-montserrat font-bold tracking-tight flex gap-3">
-            {[
-              { icon: <AppleLogo />, label: "App Store" },
-              { icon: <PlayStoreLogo />, label: "Google Play" },
-            ].map(({ icon, label }) => (
-              <motion.button
-                key={label}
-                whileHover={{ scale: 1.04, y: -1 }}
-                whileTap={{ scale: 0.97 }}
-                className="flex items-center gap-2 border border-white/[0.1] hover:border-white/25 rounded-lg px-4 py-2 text-xs font-medium text-white/70 transition-all duration-200"
-              >
-                {icon}
-                {label}
-              </motion.button>
-            ))}
+          <div className="flex gap-4">
+            <img
+              src={appleLogo}
+              className="h-12 cursor-pointer hover:scale-105 transition"
+            />
+            <img
+              src={playStoreLogo}
+              className="h-12 cursor-pointer hover:scale-105 transition"
+            />
           </div>
         </div>
 
-        {/* Company links */}
+        {/* Company Links */}
         <div>
-          <h4 className="font-montserrat font-bold tracking-tight text-xs font-semibold tracking-[1.5px] uppercase text-white/40 mb-5">
+          <h4 className="font-montserrat text-xs font-semibold tracking-[1.5px] uppercase text-white/40 mb-5">
             Company
           </h4>
+
           <ul className="list-none space-y-3">
             {footerLinks.map((link) => (
               <li key={link}>
                 <a
                   href="#"
-                  className="font-montserrat tracking-tight text-white/70 hover:text-brand-red text-sm no-underline transition-colors duration-200"
+                  className="font-montserrat text-white/70 hover:text-brand-red text-sm no-underline transition-colors duration-200"
                 >
                   {link}
                 </a>
@@ -86,9 +56,10 @@ export default function Footer() {
 
         {/* Contact */}
         <div>
-          <h4 className="font-montserrat font-bold tracking-tight text-xs tracking-[1.5px] uppercase text-white/40 mb-5">
+          <h4 className="font-montserrat text-xs font-semibold tracking-[1.5px] uppercase text-white/40 mb-5">
             Get in touch
           </h4>
+
           <div className="space-y-3">
             <div className="flex items-center gap-2 text-sm text-white/70">
               <svg
@@ -105,6 +76,7 @@ export default function Footer() {
               </svg>
               +1-212 456 7890
             </div>
+
             <div className="flex items-center gap-2 text-sm text-white/70">
               <svg
                 width="15"
@@ -125,8 +97,8 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Bottom bar */}
-      <div className="font-montserrat font-bold tracking-tight border-t border-white/[0.06] pt-6 text-center text-white/30 text-xs">
+      {/* Bottom Bar */}
+      <div className="font-montserrat border-t border-white/[0.06] pt-6 text-center text-white/30 text-xs">
         Copyright 2025 © QuickShow. All Rights Reserved.
       </div>
     </footer>
